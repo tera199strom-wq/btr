@@ -1,0 +1,1374 @@
+{
+  "brand": "Betterdays Store",
+  "business_location": "Kota Surakarta",
+  "collection_date": "2026-12-16",
+  "platform": "Tokopedia saja",
+  "product_count": 96,
+  "category_counts": {
+    "Celana": 16,
+    "Crewneck": 1,
+    "Hoodie": 5,
+    "Hoodie Lengan Pendek": 5,
+    "Jaket Varsity": 5,
+    "KAOS": 2,
+    "Kaos Oversize": 11,
+    "Kemeja": 37,
+    "Rugby Shirt": 6,
+    "Sling Bag": 1,
+    "Topi": 2,
+    "Tote Bag": 5
+  },
+  "deduplication": "Produk dideduplikasi berdasarkan URL Tokopedia. Halaman Semua Produk digabung dengan etalase Jaket Varsity dan Rugby Shirt yang terpisah.",
+  "source_urls": [
+    "https://www.tokopedia.com/betterdaystore/product",
+    "https://www.tokopedia.com/betterdaystore/product/page/2",
+    "https://www.tokopedia.com/betterdaystore/etalase/jaket-varsity?perpage=80",
+    "https://www.tokopedia.com/betterdaystore/etalase/rugby-shirt?perpage=80"
+  ],
+  "products": [
+    {
+      "name": "Kaos OverSize Polos Betterdays - ABIYU",
+      "price": "Rp 99.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/kaos-oversize-polos-betterdays-abiyu?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2024/5/10/8491eebf-35f3-437b-8e02-c64bd3c11251.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351299&x-signature=hab0maFns6qzHLpaTIgUJ2M%2FMfQ%3D&x-signature-webp=hab0maFns6qzHLpaTIgUJ2M%2FMfQ%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/001-kaos-oversize-polos-betterdays-abiyu.webp",
+      "id": "betterdays-tkp-001",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kaos Oversize",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Kemeja Hawai Lengan Pendek Betterdayys - CONVERED",
+      "price": "Rp 125.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/kemeja-hawai-lengan-pendek-betterdayys-convered?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p19-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2024/5/10/44287cd7-a611-4d9a-bd32-c0f6dd7515b1.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351299&x-signature=hgmbAQRqt5IXSi7PIpphXEw87DE%3D&x-signature-webp=hgmbAQRqt5IXSi7PIpphXEw87DE%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/002-kemeja-hawai-lengan-pendek-betterdayys-convered.webp",
+      "id": "betterdays-tkp-002",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Hoodie Lengan Pendek",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betetrdays Kemeja koko HASBI tersedia 5 warna",
+      "price": "Rp 125.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betetrdays-kemeja-koko-hasbi-tersedia-5-warna?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2024/5/10/362668a8-46ba-48d0-8ca5-37aba7e3305c.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351299&x-signature=qXF4ul%2BSVVEi2s7tBj7hGQ9WA%2Bg%3D&x-signature-webp=qXF4ul%2BSVVEi2s7tBj7hGQ9WA%2Bg%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/003-betetrdays-kemeja-koko-hasbi-tersedia-5-warna.webp",
+      "id": "betterdays-tkp-003",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Kaos Distro Pria OverSize Hitam - SOBAGIRI OZ BK",
+      "price": "Rp 99.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-distro-pria-oversize-hitam-sobagiri-oz-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2024/2/6/9d62a7ca-252d-4f87-ba28-fc8ca5964adf.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351299&x-signature=f%2FQc2LMwuHQ6HPQX8D1eGYp2n9s%3D&x-signature-webp=f%2FQc2LMwuHQ6HPQX8D1eGYp2n9s%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/004-betterdays-kaos-distro-pria-oversize-hitam-sobagiri-oz-bk.webp",
+      "id": "betterdays-tkp-004",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kaos Oversize",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays kaos Distro Pria OverSize Putih - MOZI OZ WH",
+      "price": "Rp 99.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-distro-pria-oversize-putih-mozi-oz-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2024/2/6/664c006e-0244-42b6-8f36-65420962cb35.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351299&x-signature=JVHB1WL3BTKqBA%2BcC0ynTcZHjeM%3D&x-signature-webp=JVHB1WL3BTKqBA%2BcC0ynTcZHjeM%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/005-betterdays-kaos-distro-pria-oversize-putih-mozi-oz-wh.webp",
+      "id": "betterdays-tkp-005",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kaos Oversize",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Kaos Distro Pria OverSize Putih - SUNAGA OZ WH",
+      "price": "Rp 99.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-distro-pria-oversize-putih-sunaga-oz-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2024/2/6/73923c3c-cbf9-4134-90cd-718f5f90683d.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351299&x-signature=5QRl0ViApro3N5z%2BQ35HOYH%2Bjg8%3D&x-signature-webp=5QRl0ViApro3N5z%2BQ35HOYH%2Bjg8%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/006-betterdays-kaos-distro-pria-oversize-putih-sunaga-oz-wh.webp",
+      "id": "betterdays-tkp-006",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kaos Oversize",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Kaos Distro Pria OverSize Putih - KIKURI",
+      "price": "Rp 99.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-distro-pria-oversize-putih-kikuri?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2024/2/6/76eb8963-478a-4eb7-8f3a-96289f84d9ee.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351299&x-signature=DTYtbbe8Qz6hUQtezMUBv6Hj5wc%3D&x-signature-webp=DTYtbbe8Qz6hUQtezMUBv6Hj5wc%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/007-betterdays-kaos-distro-pria-oversize-putih-kikuri.webp",
+      "id": "betterdays-tkp-007",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kaos Oversize",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Kaos Distro Pria OverSize Hitam - FORTUES OZ BK",
+      "price": "Rp 99.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-distro-pria-oversize-hitam-fortues-oz-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2024/2/6/ce0e99fe-571e-4104-a927-fc4112de319c.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351299&x-signature=1%2FafylRwE%2B0Wt2jR6b2pq7lXHHU%3D&x-signature-webp=1%2FafylRwE%2B0Wt2jR6b2pq7lXHHU%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/008-betterdays-kaos-distro-pria-oversize-hitam-fortues-oz-bk.webp",
+      "id": "betterdays-tkp-008",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kaos Oversize",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Kaos Distro Pria OverSize Hitam - UNAGI OZ BK",
+      "price": "Rp 99.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-distro-pria-oversize-hitam-unagi-oz-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2024/2/6/db64a75f-330b-4681-95a0-23ba1ed6205f.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351299&x-signature=T4y5%2Fy375v3ZnxvFQt%2B%2BC5YFwiE%3D&x-signature-webp=T4y5%2Fy375v3ZnxvFQt%2B%2BC5YFwiE%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/009-betterdays-kaos-distro-pria-oversize-hitam-unagi-oz-bk.webp",
+      "id": "betterdays-tkp-009",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kaos Oversize",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Tas Sling Bag Corduroy Black Betterdays - JEIDEN SB BK",
+      "price": "Rp 95.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/tas-sling-bag-corduroy-black-betterdays-jeiden-sb-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2024/1/22/62ac0133-58fe-44c1-a0fb-e2b8160f7e54.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351299&x-signature=qc2nIvhDCqZW%2BTSIjiXv9jB7big%3D&x-signature-webp=qc2nIvhDCqZW%2BTSIjiXv9jB7big%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/010-tas-sling-bag-corduroy-black-betterdays-jeiden-sb-bk.webp",
+      "id": "betterdays-tkp-010",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Sling Bag",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Rugby Shirt Grey - HOOGKER RBS GRY",
+      "price": "Rp 149.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-rugby-shirt-grey-hoogker-rbs-gry?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/10/2/d2379e15-7c55-4047-9788-c5d4acdb78bf.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=9QhkVlfcORmrDUqeD0Ge6%2FWJ9Ag%3D&x-signature-webp=9QhkVlfcORmrDUqeD0Ge6%2FWJ9Ag%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/011-betterdays-rugby-shirt-grey-hoogker-rbs-gry.webp",
+      "id": "betterdays-tkp-011",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Rugby Shirt",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/etalase/rugby-shirt?perpage=80"
+    },
+    {
+      "name": "Betterdays Rugby Shirt Black - HOOGKER RBS BK",
+      "price": "Rp 149.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-rugby-shirt-black-hoogker-rbs-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/10/2/5b325a33-b8bf-4bf2-9a81-9ee8ca2bffe6.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=3I3dFXxrmq122hmfkoGAQ3e6cBI%3D&x-signature-webp=3I3dFXxrmq122hmfkoGAQ3e6cBI%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/012-betterdays-rugby-shirt-black-hoogker-rbs-bk.webp",
+      "id": "betterdays-tkp-012",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Rugby Shirt",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/etalase/rugby-shirt?perpage=80"
+    },
+    {
+      "name": "Betterdays Kaos T-shirt Oversize Pocket Mustard - KELLY OZ YL",
+      "price": "Rp 98.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-t-shirt-oversize-pocket-mustard-kelly-oz-yl?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p19-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/30/215003e2-2222-410a-af6f-af09a83d25cd.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=1dMNWdFhVBUxR%2Fib9Uw77sKGw1o%3D&x-signature-webp=1dMNWdFhVBUxR%2Fib9Uw77sKGw1o%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/013-betterdays-kaos-t-shirt-oversize-pocket-mustard-kelly-oz-yl.webp",
+      "id": "betterdays-tkp-013",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Kaos T-shirt Oversize Pocket Black - KELLY OZ BK",
+      "price": "Rp 98.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-t-shirt-oversize-pocket-black-kelly-oz-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/30/7d0ab6f8-6ed7-458b-bf8a-5aac9b9433e1.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=fYbwdlBz9G01Gc5OeuweyW%2BFZ58%3D&x-signature-webp=fYbwdlBz9G01Gc5OeuweyW%2BFZ58%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/014-betterdays-kaos-t-shirt-oversize-pocket-black-kelly-oz-bk.webp",
+      "id": "betterdays-tkp-014",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Celna Pendek Cargo Taslan Cream - LEVI SP CRM",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-celna-pendek-cargo-taslan-cream-levi-sp-crm?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/29/dfcfe2bc-2de9-4cf7-831a-c4f46031f650.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=04Vr0LblUwRT%2BAvpzzK73phkg%2Bw%3D&x-signature-webp=04Vr0LblUwRT%2BAvpzzK73phkg%2Bw%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/015-betterdays-celna-pendek-cargo-taslan-cream-levi-sp-crm.webp",
+      "id": "betterdays-tkp-015",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Rugby Shirt Stripe - PIETER RGB GRN/NV",
+      "price": "Rp 149.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-rugby-shirt-stripe-pieter-rgb-grn-nv?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/27/ec9094d6-84d4-44c5-8455-da9afde3f245.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=smtRCkHMDWYq7pCKT8trTEbwGCw%3D&x-signature-webp=smtRCkHMDWYq7pCKT8trTEbwGCw%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/016-betterdays-rugby-shirt-stripe-pieter-rgb-grn-nv.webp",
+      "id": "betterdays-tkp-016",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Rugby Shirt",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/etalase/rugby-shirt?perpage=80"
+    },
+    {
+      "name": "Betterdays Kaos T-shirt Oversize Pocket Vrown - KELLY OZ BRW",
+      "price": "Rp 98.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-t-shirt-oversize-pocket-vrown-kelly-oz-brw?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/27/7f4d2c68-abd5-4595-aba6-11a69dba7195.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=1G2KpBQREXqIIr%2B%2FdhTBeAka8Mc%3D&x-signature-webp=1G2KpBQREXqIIr%2B%2FdhTBeAka8Mc%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/017-betterdays-kaos-t-shirt-oversize-pocket-vrown-kelly-oz-brw.webp",
+      "id": "betterdays-tkp-017",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Track Pants Cargo Parasut Black - TXP PROJECT BK",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-track-pants-cargo-parasut-black-txp-project-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/25/83a43dd8-2942-458d-9f3f-eac25e33833f.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=jTz8v4rXdQgt064blCPFYgC5cHw%3D&x-signature-webp=jTz8v4rXdQgt064blCPFYgC5cHw%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/018-betterdays-track-pants-cargo-parasut-black-txp-project-bk.webp",
+      "id": "betterdays-tkp-018",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Rugby Shirt Stripe - PIETER RGB GRN/WH",
+      "price": "Rp 149.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-rugby-shirt-stripe-pieter-rgb-grn-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/25/16c79108-9257-4c7f-b807-c32c7bef1752.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=DxFkIDDxzkCwdkZOWI8E4bb%2BvQA%3D&x-signature-webp=DxFkIDDxzkCwdkZOWI8E4bb%2BvQA%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/019-betterdays-rugby-shirt-stripe-pieter-rgb-grn-wh.webp",
+      "id": "betterdays-tkp-019",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Rugby Shirt",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/etalase/rugby-shirt?perpage=80"
+    },
+    {
+      "name": "Betterdays Track Pants Cargo Parasut Grey - TXP PROJECT GRY",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-track-pants-cargo-parasut-grey-txp-project-gry?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p19-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/25/95a3beaa-5caf-4dc4-aea4-18180f0537e9.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=x1Sa6r0EIrxurdsa2Eo7ld9OYQU%3D&x-signature-webp=x1Sa6r0EIrxurdsa2Eo7ld9OYQU%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/020-betterdays-track-pants-cargo-parasut-grey-txp-project-gry.webp",
+      "id": "betterdays-tkp-020",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays track Pants Cargo Parasut Green - TXP PROJECTGRN",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-track-pants-cargo-parasut-green-txp-projectgrn?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/25/df6a6065-f6ea-47d1-9624-7c5375fdfe17.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=v7Uq7GiGzjT37KotVLIILmBq8pU%3D&x-signature-webp=v7Uq7GiGzjT37KotVLIILmBq8pU%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/021-betterdays-track-pants-cargo-parasut-green-txp-projectgrn.webp",
+      "id": "betterdays-tkp-021",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Kaos T-shirt Oversize Pocket white - KELLY OZ WH",
+      "price": "Rp 98.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-t-shirt-oversize-pocket-white-kelly-oz-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/27/81e1be41-db00-40f5-a8dc-f6e1680ad605.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=GGmx%2FrAEUjxoEvkkAgMQrSJ00NU%3D&x-signature-webp=GGmx%2FrAEUjxoEvkkAgMQrSJ00NU%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/022-betterdays-kaos-t-shirt-oversize-pocket-white-kelly-oz-wh.webp",
+      "id": "betterdays-tkp-022",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Rugby shirt Stripe - PIETER RGB BK/WH",
+      "price": "Rp 149.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-rugby-shirt-stripe-pieter-rgb-bk-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/21/9946699b-418f-4443-ba5c-32d6c87a908d.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=jx9%2FBzKe6EMO9DNXLhZIxyowpAE%3D&x-signature-webp=jx9%2FBzKe6EMO9DNXLhZIxyowpAE%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/023-betterdays-rugby-shirt-stripe-pieter-rgb-bk-wh.webp",
+      "id": "betterdays-tkp-023",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Rugby Shirt",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/etalase/rugby-shirt?perpage=80"
+    },
+    {
+      "name": "Betterdays Jacket Cagoule Fleece Black White - SAGE CGL BW",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-jacket-cagoule-fleece-black-white-sage-cgl-bw?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/21/747452c1-aab1-4bb3-99b8-886d53831451.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=H9J1h1qo0xuU38yKfL87nx6iGB0%3D&x-signature-webp=H9J1h1qo0xuU38yKfL87nx6iGB0%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/024-betterdays-jacket-cagoule-fleece-black-white-sage-cgl-bw.webp",
+      "id": "betterdays-tkp-024",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "KAOS",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Beterdays T-shirt Kaos - SLICER",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/beterdays-t-shirt-kaos-slicer?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/16/1fd8e582-f2d3-4a17-adaa-160b0096593a.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=bhr4RPmVf0iJHvLZ65yDzgkEbeQ%3D&x-signature-webp=bhr4RPmVf0iJHvLZ65yDzgkEbeQ%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/025-beterdays-t-shirt-kaos-slicer.webp",
+      "id": "betterdays-tkp-025",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - HANDO",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-hando?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/16/3732d94a-99eb-4362-aa9a-30d453913a41.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=h1BTtaymaVD0B3GmFzxqcxxhNjM%3D&x-signature-webp=h1BTtaymaVD0B3GmFzxqcxxhNjM%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/026-betterdays-t-shirt-kaos-hando.webp",
+      "id": "betterdays-tkp-026",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - DEON",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-deon?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/16/518e0e4b-4a1c-4b5d-8bea-a163e85e901d.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=R%2Fdrx88a%2BjPxZpX6z0nnwLzRggc%3D&x-signature-webp=R%2Fdrx88a%2BjPxZpX6z0nnwLzRggc%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/027-betterdays-t-shirt-kaos-deon.webp",
+      "id": "betterdays-tkp-027",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirrt Kaos - GARCON",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirrt-kaos-garcon?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/16/25e4d77d-5e96-4d33-b254-ec104f4025e6.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=sawnMxu%2FStIyi1g4%2BZHkSVixzlY%3D&x-signature-webp=sawnMxu%2FStIyi1g4%2BZHkSVixzlY%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/028-betterdays-t-shirrt-kaos-garcon.webp",
+      "id": "betterdays-tkp-028",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "KAOS",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - MODESTO",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-modesto?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p19-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/16/9644e2e2-e5c3-4e44-b2cf-aa5499ef2c58.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=T3GoH%2FpWpos4G0VEZd%2B4ySmFyoI%3D&x-signature-webp=T3GoH%2FpWpos4G0VEZd%2B4ySmFyoI%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/029-betterdays-t-shirt-kaos-modesto.webp",
+      "id": "betterdays-tkp-029",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - RADO",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-rado?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/9/16/a187f6ff-aba0-40f2-9514-03dfc81dd95b.jpg~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797351324&x-signature=vMiCfTbFxaJRpHNyDJirDIafezs%3D&x-signature-webp=vMiCfTbFxaJRpHNyDJirDIafezs%3D&ect=4g",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/030-betterdays-t-shirt-kaos-rado.webp",
+      "id": "betterdays-tkp-030",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt kaos - CHOSEN",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-chosen?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/031-betterdays-t-shirt-kaos-chosen.webp",
+      "id": "betterdays-tkp-031",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - LEVANTE",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-levante?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/032-betterdays-t-shirt-kaos-levante.webp",
+      "id": "betterdays-tkp-032",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - CAMINO",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-camino?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/033-betterdays-t-shirt-kaos-camino.webp",
+      "id": "betterdays-tkp-033",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - GOVY",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-govy?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/034-betterdays-t-shirt-kaos-govy.webp",
+      "id": "betterdays-tkp-034",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - DRAFT",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-draft?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/035-betterdays-t-shirt-kaos-draft.webp",
+      "id": "betterdays-tkp-035",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Kaos T-shirt Stripe - SHAKA BRW/NV",
+      "price": "Rp 98.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-t-shirt-stripe-shaka-brw-nv?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/036-betterdays-kaos-t-shirt-stripe-shaka-brw-nv.webp",
+      "id": "betterdays-tkp-036",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Kaos T-shirt Stripe - SHAKA MR/NV",
+      "price": "Rp 98.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-t-shirt-stripe-shaka-mr-nv?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/037-betterdays-kaos-t-shirt-stripe-shaka-mr-nv.webp",
+      "id": "betterdays-tkp-037",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays kaos T-shirt Stripe - SHAKA ORG/NV",
+      "price": "Rp 98.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-t-shirt-stripe-shaka-org-nv?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/038-betterdays-kaos-t-shirt-stripe-shaka-org-nv.webp",
+      "id": "betterdays-tkp-038",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - VITY",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-vity?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/039-betterdays-t-shirt-kaos-vity.webp",
+      "id": "betterdays-tkp-039",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - PUCK",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-puck?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/040-betterdays-t-shirt-kaos-puck.webp",
+      "id": "betterdays-tkp-040",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - STEPER",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-steper?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/041-betterdays-t-shirt-kaos-steper.webp",
+      "id": "betterdays-tkp-041",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - DIFICI",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-difici?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/042-betterdays-t-shirt-kaos-difici.webp",
+      "id": "betterdays-tkp-042",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - TRACTA",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-tracta?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/043-betterdays-t-shirt-kaos-tracta.webp",
+      "id": "betterdays-tkp-043",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - ANNO",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-anno?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/044-betterdays-t-shirt-kaos-anno.webp",
+      "id": "betterdays-tkp-044",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - COBE",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-cobe?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/045-betterdays-t-shirt-kaos-cobe.webp",
+      "id": "betterdays-tkp-045",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Celana Pendek Board Short - HASKY SP NV",
+      "price": "Rp 80.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-celana-pendek-board-short-hasky-sp-nv?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/046-betterdays-celana-pendek-board-short-hasky-sp-nv.webp",
+      "id": "betterdays-tkp-046",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Tote Bag White - VALKREY TB WH",
+      "price": "Rp 89.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-tote-bag-white-valkrey-tb-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/047-betterdays-tote-bag-white-valkrey-tb-wh.webp",
+      "id": "betterdays-tkp-047",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Tote Bag",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Pullover Hoodie Lengan Pendek Hitam - NEBRASKA HDS BK",
+      "price": "Rp 139.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-pullover-hoodie-lengan-pendek-hitam-nebraska-hds-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/048-betterdays-pullover-hoodie-lengan-pendek-hitam-nebraska-hds-bk.webp",
+      "id": "betterdays-tkp-048",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Hoodie Lengan Pendek",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos White - FORTE WH",
+      "price": "Rp 80.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-white-forte-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/049-betterdays-t-shirt-kaos-white-forte-wh.webp",
+      "id": "betterdays-tkp-049",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos Black - BORDER BK",
+      "price": "Rp 80.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-black-border-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/050-betterdays-t-shirt-kaos-black-border-bk.webp",
+      "id": "betterdays-tkp-050",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Bettterdays Tote Bag Black - REDFLAG TB BK",
+      "price": "Rp 89.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/bettterdays-tote-bag-black-redflag-tb-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/051-bettterdays-tote-bag-black-redflag-tb-bk.webp",
+      "id": "betterdays-tkp-051",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Tote Bag",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Tote Bag Black - VUELTO TB BK",
+      "price": "Rp 89.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-tote-bag-black-vuelto-tb-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/052-betterdays-tote-bag-black-vuelto-tb-bk.webp",
+      "id": "betterdays-tkp-052",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Tote Bag",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Tote Bag Black - SEVERAL TB BK",
+      "price": "Rp 89.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-tote-bag-black-several-tb-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/053-betterdays-tote-bag-black-several-tb-bk.webp",
+      "id": "betterdays-tkp-053",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Tote Bag",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Tote Bag White - RANCH TB WH",
+      "price": "Rp 89.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-tote-bag-white-ranch-tb-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/054-betterdays-tote-bag-white-ranch-tb-wh.webp",
+      "id": "betterdays-tkp-054",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Tote Bag",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Pullover Hoodie Lengan Pendek White - NEBRASKA HDS WH",
+      "price": "Rp 139.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-pullover-hoodie-lengan-pendek-white-nebraska-hds-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/055-betterdays-pullover-hoodie-lengan-pendek-white-nebraska-hds-wh.webp",
+      "id": "betterdays-tkp-055",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Hoodie Lengan Pendek",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Pullover Hoodie Lengan Pendek Grey - NEBRASKA HDS GRY",
+      "price": "Rp 139.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-pullover-hoodie-lengan-pendek-grey-nebraska-hds-gry?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/056-betterdays-pullover-hoodie-lengan-pendek-grey-nebraska-hds-gry.webp",
+      "id": "betterdays-tkp-056",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Hoodie Lengan Pendek",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Pllover Hoodie Lengan Pendek Burgundy - NEBRASKA HDS BG",
+      "price": "Rp 139.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-pllover-hoodie-lengan-pendek-burgundy-nebraska-hds-bg?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/057-betterdays-pllover-hoodie-lengan-pendek-burgundy-nebraska-hds-bg.webp",
+      "id": "betterdays-tkp-057",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Hoodie Lengan Pendek",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Jaket Pullover Hoodie - YUNA",
+      "price": "Rp 149.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-jaket-pullover-hoodie-yuna?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/058-betterdays-jaket-pullover-hoodie-yuna.webp",
+      "id": "betterdays-tkp-058",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Hoodie",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt kaos - ALL OVER",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-all-over?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/059-betterdays-t-shirt-kaos-all-over.webp",
+      "id": "betterdays-tkp-059",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos- WRAP",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-wrap?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/060-betterdays-t-shirt-kaos-wrap.webp",
+      "id": "betterdays-tkp-060",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - FLEAS",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-fleas?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/061-betterdays-t-shirt-kaos-fleas.webp",
+      "id": "betterdays-tkp-061",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - WHYSE",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-whyse?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/062-betterdays-t-shirt-kaos-whyse.webp",
+      "id": "betterdays-tkp-062",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - ROMANIA",
+      "price": "Rp 79.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-romania?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/063-betterdays-t-shirt-kaos-romania.webp",
+      "id": "betterdays-tkp-063",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos - LUIST",
+      "price": "Rp 75.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-luist?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/064-betterdays-t-shirt-kaos-luist.webp",
+      "id": "betterdays-tkp-064",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos Black - FORTE BK",
+      "price": "Rp 80.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-black-forte-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/065-betterdays-t-shirt-kaos-black-forte-bk.webp",
+      "id": "betterdays-tkp-065",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos Black - HOLYDISE BK",
+      "price": "Rp 80.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-black-holydise-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/066-betterdays-t-shirt-kaos-black-holydise-bk.webp",
+      "id": "betterdays-tkp-066",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays T-shirt Kaos Black - MINDED BK",
+      "price": "Rp 80.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-t-shirt-kaos-black-minded-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/067-betterdays-t-shirt-kaos-black-minded-bk.webp",
+      "id": "betterdays-tkp-067",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Celana Panjang Cargo Pants Grey - AODA LP GRY",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-celana-panjang-cargo-pants-grey-aoda-lp-gry?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/068-betterdays-celana-panjang-cargo-pants-grey-aoda-lp-gry.webp",
+      "id": "betterdays-tkp-068",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Beterdays Celana Panjang Cargo Pants Bronze - NUSH LP BRW",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/beterdays-celana-panjang-cargo-pants-bronze-nush-lp-brw?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/069-beterdays-celana-panjang-cargo-pants-bronze-nush-lp-brw.webp",
+      "id": "betterdays-tkp-069",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Celana Pendek Board Short - HASKY SP OLV",
+      "price": "Rp 80.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-celana-pendek-board-short-hasky-sp-olv?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/070-betterdays-celana-pendek-board-short-hasky-sp-olv.webp",
+      "id": "betterdays-tkp-070",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Celana Pendek cargo Taslan Navy - LEVI CP NV",
+      "price": "Rp 140.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-celana-pendek-cargo-taslan-navy-levi-cp-nv?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/071-betterdays-celana-pendek-cargo-taslan-navy-levi-cp-nv.webp",
+      "id": "betterdays-tkp-071",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Celana Pendek Cargo Taslan Hitam - LEVI SP BK",
+      "price": "Rp 140.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-celana-pendek-cargo-taslan-hitam-levi-sp-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/072-betterdays-celana-pendek-cargo-taslan-hitam-levi-sp-bk.webp",
+      "id": "betterdays-tkp-072",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Celana Panjang Cargo Pants - RUBIX LP CRM",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-celana-panjang-cargo-pants-rubix-lp-crm?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/073-betterdays-celana-panjang-cargo-pants-rubix-lp-crm.webp",
+      "id": "betterdays-tkp-073",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Celana Panjang Cargo Pants - DEBBY LP ARM",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-celana-panjang-cargo-pants-debby-lp-arm?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/074-betterdays-celana-panjang-cargo-pants-debby-lp-arm.webp",
+      "id": "betterdays-tkp-074",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Celana Panjang Cargo Pants - BALTO LP DBRW",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-celana-panjang-cargo-pants-balto-lp-dbrw?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/075-betterdays-celana-panjang-cargo-pants-balto-lp-dbrw.webp",
+      "id": "betterdays-tkp-075",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Celan Pendek Cargo Pants - KALOLO CP GRY",
+      "price": "Rp 140.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-celan-pendek-cargo-pants-kalolo-cp-gry?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/076-betterdays-celan-pendek-cargo-pants-kalolo-cp-gry.webp",
+      "id": "betterdays-tkp-076",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Celana Pendek Cargo Pants - COOBI CP BRW",
+      "price": "Rp 140.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-celana-pendek-cargo-pants-coobi-cp-brw?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/077-betterdays-celana-pendek-cargo-pants-coobi-cp-brw.webp",
+      "id": "betterdays-tkp-077",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Celana Pendek cargo Pants Black - CEKA CP BK",
+      "price": "Rp 140.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-celana-pendek-cargo-pants-black-ceka-cp-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/078-betterdays-celana-pendek-cargo-pants-black-ceka-cp-bk.webp",
+      "id": "betterdays-tkp-078",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Celana",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Random Goodsale Crewneck IDR 80.000",
+      "price": "Rp 80.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-random-goodsale-crewneck-idr-80-000?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/079-betterdays-random-goodsale-crewneck-idr-80-000.webp",
+      "id": "betterdays-tkp-079",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Crewneck",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays random Good Sale Hoodie IDR 100.000",
+      "price": "Rp 100.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-random-good-sale-hoodie-idr-100-000?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/080-betterdays-random-good-sale-hoodie-idr-100-000.webp",
+      "id": "betterdays-tkp-080",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Hoodie",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Fleece Shirt jaket Putih - TOJI SF WH",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-fleece-shirt-jaket-putih-toji-sf-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/081-betterdays-fleece-shirt-jaket-putih-toji-sf-wh.webp",
+      "id": "betterdays-tkp-081",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kemeja",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays kaos OverSize Putih - NOWAES OZ WH",
+      "price": "Rp 98.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-oversize-putih-nowaes-oz-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/082-betterdays-kaos-oversize-putih-nowaes-oz-wh.webp",
+      "id": "betterdays-tkp-082",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kaos Oversize",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Kaos OverSize Putih - BEYON OZ WH",
+      "price": "Rp 98.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-oversize-putih-beyon-oz-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/083-betterdays-kaos-oversize-putih-beyon-oz-wh.webp",
+      "id": "betterdays-tkp-083",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kaos Oversize",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays kaos OverSize Putih - OBVIUS OZ WH",
+      "price": "Rp 98.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-oversize-putih-obvius-oz-wh?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/084-betterdays-kaos-oversize-putih-obvius-oz-wh.webp",
+      "id": "betterdays-tkp-084",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kaos Oversize",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Jaket Hoodie Ziper Black - CREALIFE ZH BK",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-jaket-hoodie-ziper-black-crealife-zh-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/085-betterdays-jaket-hoodie-ziper-black-crealife-zh-bk.webp",
+      "id": "betterdays-tkp-085",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Hoodie",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Jaket Hoodie Ziper Black - OWNERS ZH BK",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-jaket-hoodie-ziper-black-owners-zh-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/086-betterdays-jaket-hoodie-ziper-black-owners-zh-bk.webp",
+      "id": "betterdays-tkp-086",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Hoodie",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays jaket Hoodie Ziper Black - ACTOR ZH BK",
+      "price": "Rp 160.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-jaket-hoodie-ziper-black-actor-zh-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/087-betterdays-jaket-hoodie-ziper-black-actor-zh-bk.webp",
+      "id": "betterdays-tkp-087",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Hoodie",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Topi PoloCaps Hat Maroon - SENNA PC MR",
+      "price": "Rp 80.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-topi-polocaps-hat-maroon-senna-pc-mr?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/088-betterdays-topi-polocaps-hat-maroon-senna-pc-mr.webp",
+      "id": "betterdays-tkp-088",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Topi",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays Topi PoloCaps Hat Black - 1989 PC BK",
+      "price": "Rp 80.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-topi-polocaps-hat-black-1989-pc-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/089-betterdays-topi-polocaps-hat-black-1989-pc-bk.webp",
+      "id": "betterdays-tkp-089",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Topi",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "name": "Betterdays kaos Oversize Hitam - METRIX OZ BK",
+      "price": "Rp 98.000",
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-kaos-oversize-hitam-metrix-oz-bk?extParam=src%3Dshop&aff_unique_id=&channel=others&chain_key=",
+      "image_source_url": "https://lf-web-assets.tokopedia-static.net/obj/tokopedia-web-sg/zeus_v2/85cc883d.svg",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "image_file": "images/090-betterdays-kaos-oversize-hitam-metrix-oz-bk.webp",
+      "id": "betterdays-tkp-090",
+      "source_notes": "Diambil dari etalase Tokopedia Betterdays Store; Shopee tidak dapat diakses karena halaman verifikasi trafik/login.",
+      "category": "Kaos Oversize",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/product"
+    },
+    {
+      "id": "betterdays-tkp-091",
+      "name": "Betterdays Jaket Varsity Red Maroon - REDBULLS VST MR",
+      "price": "Rp 249.000",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-jaket-varsity-red-maroon-redbulls-vst-mr",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/3/14/b82495a1-fb99-451d-ae2e-c0a3d662327e.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797391180&x-signature=2SWptI69fHsdMF9AiSamqpWQtdo%3D&x-signature-webp=2SWptI69fHsdMF9AiSamqpWQtdo%3D&ect=4g",
+      "image_file": "images/091-betterdays-jaket-varsity-red-maroon-redbulls-vst-mr.webp",
+      "source_notes": "Diambil dari etalase kategori Tokopedia.",
+      "category": "Jaket Varsity",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/etalase/jaket-varsity?perpage=80"
+    },
+    {
+      "id": "betterdays-tkp-092",
+      "name": "Betterdays Jaket Varsity Black - WOLFGANG VST GRN",
+      "price": "Rp 249.000",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-jaket-varsity-black-wolfgang-vst-grn",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/1/28/12349ea4-8e75-4294-a1c1-15bd3860bcc1.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797391180&x-signature=G61DuOhQpDXlRch2JnbIhfpsvL8%3D&x-signature-webp=G61DuOhQpDXlRch2JnbIhfpsvL8%3D&ect=4g",
+      "image_file": "images/092-betterdays-jaket-varsity-black-wolfgang-vst-grn.webp",
+      "source_notes": "Diambil dari etalase kategori Tokopedia.",
+      "category": "Jaket Varsity",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/etalase/jaket-varsity?perpage=80"
+    },
+    {
+      "id": "betterdays-tkp-093",
+      "name": "Betterdays Jaket Varsity Black - MARINE VST BK",
+      "price": "Rp 249.000",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-jaket-varsity-black-marine-vst-bk",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2022/12/7/2bb85584-4667-44bd-9dc8-8f4ad66b2389.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797391180&x-signature=pi7B6572JN4FDc9q0qPtO2xwAx0%3D&x-signature-webp=pi7B6572JN4FDc9q0qPtO2xwAx0%3D&ect=4g",
+      "image_file": "images/093-betterdays-jaket-varsity-black-marine-vst-bk.webp",
+      "source_notes": "Diambil dari etalase kategori Tokopedia.",
+      "category": "Jaket Varsity",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/etalase/jaket-varsity?perpage=80"
+    },
+    {
+      "id": "betterdays-tkp-094",
+      "name": "Betterdays Jaket Varsity Black - RUISH VST BK",
+      "price": "Rp 249.000",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-jaket-varsity-black-ruish-vst-bk",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2022/10/12/4f50387a-023a-464a-bb7b-7e92ef61b4b0.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797391180&x-signature=WpLl8mx4Yt3uyQw8z32pGiisQjs%3D&x-signature-webp=WpLl8mx4Yt3uyQw8z32pGiisQjs%3D&ect=4g",
+      "image_file": "images/094-betterdays-jaket-varsity-black-ruish-vst-bk.webp",
+      "source_notes": "Diambil dari etalase kategori Tokopedia.",
+      "category": "Jaket Varsity",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/etalase/jaket-varsity?perpage=80"
+    },
+    {
+      "id": "betterdays-tkp-095",
+      "name": "Betterdays Jaket Varsity Green - DEMON VST GRN",
+      "price": "Rp 249.000",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-jaket-varsity-green-demon-vst-grn",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2022/10/12/14b6b37f-0788-49c0-90c4-79845726db01.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797391180&x-signature=lScfrdKgWQ9b8HeLQzUbKkjef7Q%3D&x-signature-webp=lScfrdKgWQ9b8HeLQzUbKkjef7Q%3D&ect=4g",
+      "image_file": "images/095-betterdays-jaket-varsity-green-demon-vst-grn.webp",
+      "source_notes": "Diambil dari etalase kategori Tokopedia.",
+      "category": "Jaket Varsity",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/etalase/jaket-varsity?perpage=80"
+    },
+    {
+      "id": "betterdays-tkp-096",
+      "name": "Betterdays Rugby Shirt Yellow - HOOGKER RBS YL",
+      "price": "Rp 149.000",
+      "platforms": [
+        "Tokopedia"
+      ],
+      "tokopedia_url": "https://tokopedia.com/betterdaystore/betterdays-rugby-shirt-yellow-hoogker-rbs-yl",
+      "image_source_url": "https://p16-images-sign-sg.tokopedia-static.net/tos-alisg-i-aphluv4xwc-sg/img/VqbcmM/2023/10/2/0e5c16be-e49e-42a3-a60a-96925f397a67.png~tplv-aphluv4xwc-white-pad-v1:200:200.webp?lk3s=ffe25714&x-expires=1797391230&x-signature=jTLHkj320rsbSXkKFDO8yJyIVTQ%3D&x-signature-webp=jTLHkj320rsbSXkKFDO8yJyIVTQ%3D&ect=4g",
+      "image_file": "images/096-betterdays-rugby-shirt-yellow-hoogker-rbs-yl.webp",
+      "source_notes": "Diambil dari etalase kategori Tokopedia.",
+      "category": "Rugby Shirt",
+      "source_category_url": "https://www.tokopedia.com/betterdaystore/etalase/rugby-shirt?perpage=80"
+    }
+  ]
+}

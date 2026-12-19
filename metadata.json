@@ -1,0 +1,6 @@
+{
+  "name": "KV Freight Group",
+  "description": "Scroll-driven freight hero for KV Freight Group — air, ocean, customs brokerage, warehousing, and project cargo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
